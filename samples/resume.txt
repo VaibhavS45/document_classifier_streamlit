@@ -1,0 +1,9 @@
+John Doe
+Email: john.doe@example.com
+Phone: (555) 123-4567
+
+Experience
+- Software Engineer at ExampleSoft (2019-2023)
+
+Skills: Python, Machine Learning, NLP, Flask
+Education: B.Sc. Computer Science

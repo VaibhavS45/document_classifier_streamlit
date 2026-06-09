@@ -1,0 +1,14 @@
+Title: Towards Efficient LLMs
+Authors: Alice Smith, Bob Lee
+
+Abstract
+This paper discusses training strategies for large language models (LLMs) and presents experiments showing improved efficiency.
+
+Methodology
+We use transformer-based architectures and distillation.
+
+Results
+Our approach reduces inference cost.
+
+References
+[1] Some related work

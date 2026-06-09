@@ -1,0 +1,10 @@
+Acme Corp
+Invoice Number: 2023-INV-045
+Date: 03/15/2023
+Bill To: Contoso Ltd.
+Total Amount: $1,245.00
+Line Items:
+- Widgets - $1,000.00
+- Service Fee - $245.00
+
+Thank you for your business.
