@@ -52,15 +52,6 @@ streamlit run app.py
 - Use the Run view and select "Run Tests (run_tests.py)" to execute tests.
 - Alternatively open an integrated terminal and run the commands above.
 
-## Prepare for GitHub
-1. Initialize git, add files, and commit:
-```bash
-git init
-git add .
-git commit -m "Initial lightweight document-classifier app"
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
-```
 
 ## Deploy to Streamlit Community Cloud
 1. Push your repository to GitHub (as above).
